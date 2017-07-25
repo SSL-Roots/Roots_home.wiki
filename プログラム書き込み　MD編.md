@@ -72,6 +72,12 @@
 <img src="https://github.com/SSL-Roots/Roots_home/blob/master/image/Buildoutput.png" width="640px">
 
 ## 6. プログラムを書き込む。
+1. Pickit3とMDを以下のように接続する。
+<img src="https://github.com/SSL-Roots/Roots_home/blob/master/image/Buildoutput.png" width="640px">
+
+2. "Make and Program Device"ボタンをクリック。
+<img src="https://github.com/SSL-Roots/Roots_home/blob/master/image/programDevice.png" width="640px">
+
 
 ## 番外編：インストール時Java(tm)がないと怒られた場合
 1. Javaダウンロードサイトに移動する。[Java:JRE](https://support.apple.com/kb/DL1572?locale=ja_JP)
