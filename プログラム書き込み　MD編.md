@@ -72,7 +72,7 @@
 <img src="https://github.com/SSL-Roots/Roots_home/blob/master/image/Buildoutput.png" width="640px">
 
 ## 6. プログラムを書き込む。
-1. Pickit3とMDを以下のように接続する。
+1. Pickit3とMDを以下のように接続する。※後に図を差し替える
 <img src="https://github.com/SSL-Roots/Roots_home/blob/master/image/Buildoutput.png" width="640px">
 
 2. "Make and Program Device"ボタンをクリック。
