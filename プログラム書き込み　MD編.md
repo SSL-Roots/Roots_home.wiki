@@ -19,5 +19,9 @@
 ## 番外編：インストール時Java(tm)がないと怒られた場合
 1. Javaダウンロードサイトに移動する。[Java:JRE](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
 2. ”JRE”ボタンをクリック。
+<img src="https://github.com/SSL-Roots/Roots_home/blob/master/image/JREdownload_1.png" width="640px">
+
 3. "Accept Lincese Agreement"チェックボックスにチェックを入れる。
+<img src="https://github.com/SSL-Roots/Roots_home/blob/master/image/JREdownload_2.png" width="640px">
+
 4. 使用しているOSにあったJREをダウンロードする。
