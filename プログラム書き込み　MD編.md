@@ -4,4 +4,20 @@
 2. プログラムをダウンロードする。
 3. プログラムをビルドする。
 4. プログラムを書き込む。
-<img src="https://github.com/SSL-Roots/Roots_home/blob/master/image/mplabx_download.png" width="640px">
+番外編：インストール時Java(tm)がないと怒られた場合
+## 1. Microchipのサイトに行き、MPLAB　Xを入手する。
+1. 右記URLに移動する。
+[Microchipsite](http://www.microchip.com/ja/mplab/mplab-x-ide)
+2. "アーカイブのダウンロード”Tabをクリック。
+<img src="https://github.com/SSL-Roots/Roots_home/blob/master/image/downloadTab.png" width="640px">
+
+3. 使用しているOSにあったMPLAB Xをダウンロード　　※’17/7/25時点　MacOSのMPLABXv2.20　をダウンロード
+<img src="https://github.com/SSL-Roots/Roots_home/blob/master/image/download_mac_mplabx.png" width="640px">
+
+4. ダウンロードしたインストーラを起動※Java(tm)がないと言われたら番外編へ
+5. 
+## 番外編：インストール時Java(tm)がないと怒られた場合
+1. Javaダウンロードサイトに移動する。[Java:JRE](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
+2. ”JRE”ボタンをクリック。
+3. "Accept Lincese Agreement"チェックボックスにチェックを入れる。
+4. 使用しているOSにあったJREをダウンロードする。
