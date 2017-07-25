@@ -27,7 +27,7 @@
 2. "アーカイブのダウンロード”Tabをクリック。
 <img src="https://github.com/SSL-Roots/Roots_home/blob/master/image/XC%E3%82%B3%E3%83%B3%E3%83%91%E3%82%A4%E3%83%A9Tab.png" width="640px">
 
-3. 使用しているOSにあったXC16コンパイラをダウンロード　　※’17/7/25時点　MacOSのXC16　v１.20をダウンロード
+3. 使用しているOSにあったXC16コンパイラをダウンロード　　※’17/7/25時点　MacOSのXC16　v１.22をダウンロード
 <img src="https://github.com/SSL-Roots/Roots_home/blob/master/image/XC%E3%82%B3%E3%83%B3%E3%83%91%E3%82%A4%E3%83%A9%E9%81%B8%E6%8A%9E.png" width="640px">
 
 4. ダウンロードしたインストーラを起動
@@ -55,12 +55,20 @@
 ## 4. MPLABXでプログラムを開く。
 1. MPLABXを起動する。
 2. ”Open　Project”ボタンをクリックする。
+<img src="https://github.com/SSL-Roots/Roots_home/blob/master/image/OpenProject.png" width="640px">
+
 3. ダウンロードしたプログラムを解凍したディレクトリに移動する。
+<img src="https://github.com/SSL-Roots/Roots_home/blob/master/image/ProjectSelect_1.png" width="640px">
+
 4. "Open”ボタンをクリック。
+<img src="https://github.com/SSL-Roots/Roots_home/blob/master/image/ProjectSelect_2.png" width="640px">
 
 ## 5. プログラムをビルドする。
 1. ”Clean and Build Project"ボタンをクリック。
-2. ”Output”Tabに””と出力されれば、ビルド完了。
+<img src="https://github.com/SSL-Roots/Roots_home/blob/master/image/BuildButton.png" width="640px">
+
+2. ”Output”Tabに”BUILD SUCCESSFUL”と出力されれば、ビルド完了。
+<img src="https://github.com/SSL-Roots/Roots_home/blob/master/image/Buildoutput.png" width="640px">
 
 ## 6. プログラムを書き込む。
 
