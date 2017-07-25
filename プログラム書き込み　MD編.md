@@ -3,8 +3,9 @@
 1. Microchipのサイトに行き、MPLAB　Xを入手する。
 2. Microchipのサイトに行き、XCコンパイラを入手する。
 3. プログラムをダウンロードする。
-4. プログラムをビルドする。
-5. プログラムを書き込む。
+4. MPLABXでプログラムを開く。
+5. プログラムをビルドする。
+6. プログラムを書き込む。
 
 番外編：インストール時Java(tm)がないと怒られた場合（Mac限定？）
 ## 1. Microchipのサイトに行き、MPLAB　Xを入手する。
@@ -41,6 +42,17 @@
 
 8. 環境変数を追加するためにチェックを入れる。
 <img src="https://github.com/SSL-Roots/Roots_home/blob/master/image/XC%E3%82%B3%E3%83%B3%E3%83%91%E3%82%A4%E3%83%A9%E7%92%B0%E5%A2%83%E5%A4%89%E6%95%B0.png" width="640px">
+
+## 3. プログラムをダウンロードする。
+1. 右記サイトに移動する。[MotorDriver](https://github.com/SSL-Roots/ROOTS_BLDC_MotorControl)
+2. ”clone　or　download”ボタンをクリック。
+<img src="https://github.com/SSL-Roots/Roots_home/blob/master/image/clonedownloadButtun.png" width="640px">
+
+3. "Download　ZIP”ボタンをクリック。
+<img src="https://github.com/SSL-Roots/Roots_home/blob/master/image/ZIPdownload.png" width="640px">
+
+4. ダウンロードしたZIPファイルを解凍する。
+
 
 ## 番外編：インストール時Java(tm)がないと怒られた場合
 1. Javaダウンロードサイトに移動する。[Java:JRE](https://support.apple.com/kb/DL1572?locale=ja_JP)
