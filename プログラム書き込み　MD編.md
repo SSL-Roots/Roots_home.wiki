@@ -1,13 +1,14 @@
 # MD（MotorDriver)へのプログラムの書き込み方
 ## ●手順　※既に実施済みの手順については、省略してください。
 1. Microchipのサイトに行き、MPLAB　Xを入手する。[link](https://github.com/SSL-Roots/Roots_home/wiki/%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0%E6%9B%B8%E3%81%8D%E8%BE%BC%E3%81%BF%E3%80%80MD%E7%B7%A8#1-microchip%E3%81%AE%E3%82%B5%E3%82%A4%E3%83%88%E3%81%AB%E8%A1%8C%E3%81%8Dmplabx%E3%82%92%E5%85%A5%E6%89%8B%E3%81%99%E3%82%8B)
-2. Microchipのサイトに行き、XCコンパイラを入手する。
-3. プログラムをダウンロードする。
-4. MPLABXでプログラムを開く。
-5. プログラムをビルドする。
-6. プログラムを書き込む。
+2. Microchipのサイトに行き、XCコンパイラを入手する。[link](https://github.com/SSL-Roots/Roots_home/wiki/%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0%E6%9B%B8%E3%81%8D%E8%BE%BC%E3%81%BF%E3%80%80MD%E7%B7%A8#2-microchip%E3%81%AE%E3%82%B5%E3%82%A4%E3%83%88%E3%81%AB%E8%A1%8C%E3%81%8Dxc%E3%82%B3%E3%83%B3%E3%83%91%E3%82%A4%E3%83%A9%E3%82%92%E5%85%A5%E6%89%8B%E3%81%99%E3%82%8B)
+3. プログラムをダウンロードする。[link](https://github.com/SSL-Roots/Roots_home/wiki/%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0%E6%9B%B8%E3%81%8D%E8%BE%BC%E3%81%BF%E3%80%80MD%E7%B7%A8#3-%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0%E3%82%92%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89%E3%81%99%E3%82%8B)
+4. MPLABXでプログラムを開く。[link](https://github.com/SSL-Roots/Roots_home/wiki/%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0%E6%9B%B8%E3%81%8D%E8%BE%BC%E3%81%BF%E3%80%80MD%E7%B7%A8#4-mplabx%E3%81%A7%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0%E3%82%92%E9%96%8B%E3%81%8F)
+5. プログラムをビルドする。[link](https://github.com/SSL-Roots/Roots_home/wiki/%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0%E6%9B%B8%E3%81%8D%E8%BE%BC%E3%81%BF%E3%80%80MD%E7%B7%A8#5-%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0%E3%82%92%E3%83%93%E3%83%AB%E3%83%89%E3%81%99%E3%82%8B)
+6. プログラムを書き込む。[link](https://github.com/SSL-Roots/Roots_home/wiki/%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0%E6%9B%B8%E3%81%8D%E8%BE%BC%E3%81%BF%E3%80%80MD%E7%B7%A8#6-%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0%E3%82%92%E6%9B%B8%E3%81%8D%E8%BE%BC%E3%82%80)
 
-番外編：インストール時Java(tm)がないと怒られた場合（Mac限定？）
+番外編：インストール時Java(tm)がないと怒られた場合（Mac限定？）[link](https://github.com/SSL-Roots/Roots_home/wiki/%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0%E6%9B%B8%E3%81%8D%E8%BE%BC%E3%81%BF%E3%80%80MD%E7%B7%A8#%E7%95%AA%E5%A4%96%E7%B7%A8%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E6%99%82javatm%E3%81%8C%E3%81%AA%E3%81%84%E3%81%A8%E6%80%92%E3%82%89%E3%82%8C%E3%81%9F%E5%A0%B4%E5%90%88)
+
 ## 1. Microchipのサイトに行き、MPLAB　Xを入手する。
 1. 右記URLに移動する。
 [Microchipsite](http://www.microchip.com/ja/mplab/mplab-x-ide)
