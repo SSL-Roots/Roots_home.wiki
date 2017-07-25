@@ -52,7 +52,11 @@
 <img src="https://github.com/SSL-Roots/Roots_home/blob/master/image/ZIPdownload.png" width="640px">
 
 4. ダウンロードしたZIPファイルを解凍する。
+## 4. MPLABXでプログラムを開く。
 
+## 5. プログラムをビルドする。
+
+## 6. プログラムを書き込む。
 
 ## 番外編：インストール時Java(tm)がないと怒られた場合
 1. Javaダウンロードサイトに移動する。[Java:JRE](https://support.apple.com/kb/DL1572?locale=ja_JP)
