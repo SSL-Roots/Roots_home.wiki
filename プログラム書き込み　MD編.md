@@ -27,11 +27,20 @@
 <img src="https://github.com/SSL-Roots/Roots_home/blob/master/image/XC%E3%82%B3%E3%83%B3%E3%83%91%E3%82%A4%E3%83%A9Tab.png" width="640px">
 
 3. 使用しているOSにあったXC16コンパイラをダウンロード　　※’17/7/25時点　MacOSのXC16　v１.20をダウンロード
-<img src="https://github.com/SSL-Roots/Roots_home/blob/master/image/downloadTab.png" width="640px">
+<img src="https://github.com/SSL-Roots/Roots_home/blob/master/image/XC%E3%82%B3%E3%83%B3%E3%83%91%E3%82%A4%E3%83%A9%E9%81%B8%E6%8A%9E.png" width="640px">
 
 4. ダウンロードしたインストーラを起動
 5. "I accept the agreement"にチェックといれ、"Next"ボタンをクリックし、インストールを進める。
+<img src="https://github.com/SSL-Roots/Roots_home/blob/master/image/XC%E3%82%B3%E3%83%B3%E3%83%91%E3%82%A4%E3%83%A9%E5%90%8C%E6%84%8F.png" width="640px">
 
+6. ”install　compiler”を選択。
+<img src="https://github.com/SSL-Roots/Roots_home/blob/master/image/XC%E3%82%B3%E3%83%B3%E3%83%91%E3%82%A4%E3%83%A9%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB.png" width="640px">
+
+7. "Installation type"ページはそのままで次へ。
+<img src="https://github.com/SSL-Roots/Roots_home/blob/master/image/XC%E3%82%B3%E3%83%B3%E3%83%91%E3%82%A4%E3%83%A9%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%AC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3.png" width="640px">
+
+8. 環境変数を追加するためにチェックを入れる。
+<img src="https://github.com/SSL-Roots/Roots_home/blob/master/image/XC%E3%82%B3%E3%83%B3%E3%83%91%E3%82%A4%E3%83%A9%E7%92%B0%E5%A2%83%E5%A4%89%E6%95%B0.png" width="640px">
 
 ## 番外編：インストール時Java(tm)がないと怒られた場合
 1. Javaダウンロードサイトに移動する。[Java:JRE](https://support.apple.com/kb/DL1572?locale=ja_JP)
