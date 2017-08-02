@@ -52,6 +52,8 @@ HighSpeedジャンパーを半田ショートすることでエンコーダICの
 2相インクリメンタル型
 
 ## 作成方法
+回路図・部品表は右記リンク先：[EncorderBoard](https://github.com/SSL-Roots/Circuit_EncoderBoard)
+
 1.IC1をはんだ付けします。ピン間が狭いため隣のピンとのショートに十分注意してください。
 
 2.LEDと抵抗をはんだ付けします。
