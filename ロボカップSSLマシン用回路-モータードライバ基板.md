@@ -51,6 +51,8 @@ Roots製メイン基板のピンソケットに挿入して使用します。
 EC45-flat 30Wにのみ対応します。30W以上のモータの場合破壊する可能性があります。
 
 ## 作成方法
+回路図・部品表は右記リンク先：[MotorDriverBoard](https://github.com/SSL-Roots/Circuit_MotorDriverBoard)
+
 1.裏面のコンデンサと抵抗をはんだ付けします。
 
 2.裏面のICをはんだ付けします。
