@@ -129,6 +129,7 @@ STRAIGHT:3.5V～5.5V
 DC2Ω以上
 
 ## 作成方法
+回路図・部品表は右記リンク先：[BoostConverterBoard](https://github.com/SSL-Roots/Circuit_BoostConverterBoard)
 1. IC200をはんだ付けします。ピン間が狭いため隣ピンとのショートに十分注意してください。
 2. IC300,IC301をはんだ付けします。
 3. トランジスタとツェナーダイオードをはんだ付けします。
