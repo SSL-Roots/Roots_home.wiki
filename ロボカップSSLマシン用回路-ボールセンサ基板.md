@@ -40,6 +40,8 @@ Roots製メイン基板と3線で接続してください。
 オープンコレクタ出力
 
 ## 作成方法
+回路図・部品表は右記リンク先：[BallSensorBoard](https://github.com/SSL-Roots/Circuit_BallSensorBoard)
+
 1.IC200をはんだ付けします。ピン間が狭いため隣のピンとのショートに十分注意してください。
 
 2.IC300,IC301をはんだ付けします。
