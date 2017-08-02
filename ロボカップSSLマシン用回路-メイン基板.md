@@ -104,6 +104,7 @@ XBeePROには対応していません。
 
 ## 作成方法
 回路図・部品表は右記リンク先：[MainBoard](https://github.com/SSL-Roots/Circuit_MainBoard)
+
 1.チップ部品をはんだ付けします。
 
 2.LCDをはんだ付けします。
