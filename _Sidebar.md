@@ -24,7 +24,7 @@ RoboCup SSL参加までの道のり
 
 　ロボット本体
 
-・［組み立て方］(https://github.com/SSL-Roots/Roots_home/wiki/ロボット組み立てマニュアル)
+・[組み立て方](https://github.com/SSL-Roots/Roots_home/wiki/ロボット組み立てマニュアル)
 
 　回路基板
 
@@ -32,7 +32,7 @@ RoboCup SSL参加までの道のり
 　[プログラムについて](https://github.com/SSL-Roots/Roots_home/wiki/プログラム解説メインボード編)
 　[プログラムの書き込み(mbed)](https://github.com/SSL-Roots/Roots_home/wiki/プログラム書き込み　mbed編)
 
-・モータドライバ（MD:Motor Driver）[基板について](https://github.com/SSL-Roots/Roots_home/wiki/ロボカップSSLマシン用回路-モータードライバ基板)　［プログラムの書き込み(dsPIC)］(https://github.com/SSL-Roots/Roots_home/wiki/プログラム書き込み　MD編)
+・モータドライバ（MD:Motor Driver）[基板について](https://github.com/SSL-Roots/Roots_home/wiki/ロボカップSSLマシン用回路-モータードライバ基板)　[プログラムの書き込み(dsPIC)](https://github.com/SSL-Roots/Roots_home/wiki/プログラム書き込み　MD編)
 
 ・ボールセンサ基板　[基板について](https://github.com/SSL-Roots/Roots_home/wiki/ロボカップSSLマシン用回路-ボールセンサ基板)
 
