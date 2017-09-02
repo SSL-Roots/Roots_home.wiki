@@ -22,7 +22,7 @@ RoboCup SSL参加までの道のり
 
 ・[ロボットの機能](https://github.com/SSL-Roots/Roots_home/wiki/必要なロボットの機能)
 
-　ロボット本体
+・[ロボット本体](https://github.com/SSL-Roots/Roots_home/wiki/%E3%83%AD%E3%83%9C%E3%83%83%E3%83%88%E6%9C%AC%E4%BD%93)
 
 ・[組み立て方](https://github.com/SSL-Roots/Roots_home/wiki/ロボット組み立てマニュアル)
 
