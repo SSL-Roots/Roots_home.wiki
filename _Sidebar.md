@@ -27,6 +27,12 @@
 
 ---------------
 
+### AIを作る
+
+[RootsのAI](https://github.com/SSL-Roots/CON-SAI)
+
+---------------
+
 ### ロボットを作る
 
 [ロボットの機能](https://github.com/SSL-Roots/Roots_home/wiki/必要なロボットの機能)
