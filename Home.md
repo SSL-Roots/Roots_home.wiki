@@ -22,4 +22,5 @@ Rootsはロボットのデータ，プログラム，その他参加に当たっ
 [[SSLとは| SSL]]
 
 ## Contact
+[RoboCup SSL 日本リーグ Slack(どなたでも参加できます）](https://join.slack.com/t/robocup-ssl-japan/shared_invite/enQtMzU5ODI5MzE4MzU4LWFmNWI4OGYzNjJkNGQ1NGNlOTA3ZGE4MzFkNmVkZGMyMjczMWZhODlmZDY3YjA3OWJhZDdiNGU4MGU0Y2MxMjM)
 [Roots Twitter公式アカウント](https://twitter.com/roots_ssl)
