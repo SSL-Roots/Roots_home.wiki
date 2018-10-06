@@ -71,6 +71,12 @@
 
 ---------------
 
+### フィールドをセッティングする
+
+[フィールドのセッティングについて](https://github.com/SSL-Roots/Roots_home/wiki/フィールドを作る)
+
+---------------
+
 ### その他
 
 [経費](https://github.com/SSL-Roots/Roots_home/wiki/ロボット作成の経費)
