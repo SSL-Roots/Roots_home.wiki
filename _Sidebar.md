@@ -73,7 +73,7 @@
 
 ### フィールドをセッティングする
 
-[フィールドをセッティングする](https://github.com/SSL-Roots/Roots_home/wiki/フィールドを作る)
+[フィールドをセッティングする](https://github.com/SSL-Roots/Roots_home/wiki/フィールドをセッティングする)
 
 ---------------
 
