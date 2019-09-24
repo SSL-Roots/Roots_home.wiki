@@ -1,8 +1,11 @@
-﻿# RootsはSSLへの参加者を増やすことを目指したチームです
+﻿# Roots - RoboCup SSL Team
+
+## RootsはSSLへの参加者を増やすことを目指したチームです
+
 Rootsはロボットのデータ，プログラム，その他参加に当たって必要なデータを公開し，SSLへ誰でも参加できることを目指すチームです．
 公開したデータをもとに大会へ参加し，各自が工夫を加えて新たなロボット，プログラムへとつなげられたら幸いです．
 
-![Roots製のSSLロボット](wiki/img_home/robot_top.JPG)
+![Roots製のSSLロボット](wiki/image/4X5A6529.JPG)
 
 ## Rootsが思い描く参加者
 ・RoboCup　SSLへ興味のある方
