@@ -1,11 +1,13 @@
 ﻿# Roots - RoboCup SSL Team
 
+![Roots製のSSLロボット](wiki/img_home/4X5A6529.JPG)
+
 ## RootsはSSLへの参加者を増やすことを目指したチームです
 
 Rootsはロボットのデータ，プログラム，その他参加に当たって必要なデータを公開し，SSLへ誰でも参加できることを目指すチームです．
 公開したデータをもとに大会へ参加し，各自が工夫を加えて新たなロボット，プログラムへとつなげられたら幸いです．
 
-![Roots製のSSLロボット](wiki/img_home/4X5A6529.JPG)
+
 
 ## Rootsが思い描く参加者
 ・RoboCup　SSLへ興味のある方
@@ -18,11 +20,13 @@ Rootsはロボットのデータ，プログラム，その他参加に当たっ
 
 ・その他，モノづくりを楽しんでいる方
 
-## Contents
+## RoboCup JapanOpen2019 に参加したロボットのリソース
 
-[[RoboCupとは | RoboCup]]
+RootsはRoboCup JapanOpen2019へ参加し、準優勝しました。  
+以下で、そのロボットのすべてのリソースを公開しています。
 
-[[SSLとは| SSL]]
+[ロボット - JapanOpen 2019 Ver](https://github.com/SSL-Roots/Roots_home/wiki/robot_Ver_JapanOpen2019)
+
 
 ## Contact
 [RoboCup SSL 日本リーグ Slack(どなたでも参加できます）](https://join.slack.com/t/robocup-ssl-japan/shared_invite/enQtMzU5ODI5MzE4MzU4LWFmNWI4OGYzNjJkNGQ1NGNlOTA3ZGE4MzFkNmVkZGMyMjczMWZhODlmZDY3YjA3OWJhZDdiNGU4MGU0Y2MxMjM)
