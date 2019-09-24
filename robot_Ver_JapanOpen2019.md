@@ -23,13 +23,8 @@ https://kuwango.hatenablog.com/entry/2019/09/23/075951
 [メインマイコン (mbed) ファームウェア](https://os.mbed.com/users/alt0710/code/Roots/)  
 [モータドライバ ファームウェア](https://github.com/SSL-Roots/ROOTS_BLDC_MotorControl)
 
-
-![Roots製のSSLロボット](wiki/img_system/DSCF2031.JPG)
-
-![Roots製のSSLロボット](wiki/img_system/DSC08979.JPG)
-
-![Roots製のSSLロボット](wiki/img_system/4X5A6467.JPG)
-
-![Roots製のSSLロボット](wiki/img_system/4X5A6471.JPG)
-
-![Roots製のSSLロボット](wiki/img_system/DSCF7352.JPG)
+![Roots製のSSLロボット](https://github.com/SSL-Roots/Roots_home/wiki/img_system/DSCF2031.JPG)
+![Roots製のSSLロボット](https://github.com/SSL-Roots/Roots_home/wiki/img_system/DSC08979.JPG)
+![Roots製のSSLロボット](https://github.com/SSL-Roots/Roots_home/wiki/img_system/4X5A6467.JPG)
+![Roots製のSSLロボット](https://github.com/SSL-Roots/Roots_home/wiki/img_system/4X5A6471.JPG)
+![Roots製のSSLロボット](https://github.com/SSL-Roots/Roots_home/wiki/img_system/DSCF7352.JPG)
