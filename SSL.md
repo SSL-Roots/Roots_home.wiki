@@ -1,11 +1,10 @@
-﻿#SSLの特徴
+﻿# SSLの特徴
 ## ロボット
 　ロボットは高さ150 mm，180 mmの円筒に収まる必要があります．
 この中に，ボールを蹴る機構，車輪，ドリブル機構，基板やバッテリーを収めます．
 
 ## システム構成
-
-![システム構成図](wiki/img_home/robot_top.JPG)
+![システム構成図](https://github.com/SSL-Roots/Roots_home/wiki/img_system/system.jpg)
 
 　ロボットがサッカーをするためには，ロボットの位置，ボールの位置がわからなければなりません．
 そのために，RoboCup SSLではフィールド上に4台のカメラを取り付け，ロボットとボールの位置を検出します．
@@ -30,5 +29,6 @@
 　RoboCup SSLではこのようにしてロボットを自動で動かし，サッカーをします．
 
 ## 詳しいルールを読む
-　詳細なルールはSSLの公式wikiで配布されています．
-[公式wiki](http://wiki.robocup.org/Small_Size_League)
+　詳細なルールはSSLの公式サイトで配布されています．
+
+[公式サイト](https://ssl.robocup.org/)
