@@ -23,6 +23,11 @@ https://kuwango.hatenablog.com/entry/2019/09/23/075951
 [メインマイコン (mbed) ファームウェア](https://os.mbed.com/users/alt0710/code/Roots/)  
 [モータドライバ ファームウェア](https://github.com/SSL-Roots/ROOTS_BLDC_MotorControl)
 
+ボールセンサ基板とエンコーダ基板は、2017年Verと同じです。
+
+[ボールセンサ基板](https://github.com/SSL-Roots/Roots_home/wiki/%E3%83%AD%E3%83%9C%E3%82%AB%E3%83%83%E3%83%97SSL%E3%83%9E%E3%82%B7%E3%83%B3%E7%94%A8%E5%9B%9E%E8%B7%AF-%E3%83%9C%E3%83%BC%E3%83%AB%E3%82%BB%E3%83%B3%E3%82%B5%E5%9F%BA%E6%9D%BF)  
+[エンコーダ基板](https://github.com/SSL-Roots/Roots_home/wiki/%E3%83%AD%E3%83%9C%E3%82%AB%E3%83%83%E3%83%97SSL%E3%83%9E%E3%82%B7%E3%83%B3%E7%94%A8%E5%9B%9E%E8%B7%AF-%E3%82%A8%E3%83%B3%E3%82%B3%E3%83%BC%E3%83%80%E5%9F%BA%E6%9D%BF)
+
 ![Roots製のSSLロボット](https://github.com/SSL-Roots/Roots_home/wiki/img_system/DSCF2031.JPG)
 ![Roots製のSSLロボット](https://github.com/SSL-Roots/Roots_home/wiki/img_system/DSC08979.JPG)
 ![Roots製のSSLロボット](https://github.com/SSL-Roots/Roots_home/wiki/img_system/4X5A6467.JPG)
