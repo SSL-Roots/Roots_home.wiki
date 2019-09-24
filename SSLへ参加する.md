@@ -1,6 +1,16 @@
+# RoboCup SSL Japan League Slack
+まずは、RoboCup SSL Japan League Slackへの登録をおすすめします。  
+2019年現在、日本のRoboCup SSLの情報が一番活発にやりとりされているコミュニティです。
+どなたでも参加できますので、以下のリンクからお気軽にご登録ください。
+
+[RoboCup SSL Japan League Slack Invitation Link](https://join.slack.com/t/robocup-ssl-japan/shared_invite/enQtMzU5ODI5MzE4MzU4LWFmNWI4OGYzNjJkNGQ1NGNlOTA3ZGE4MzFkNmVkZGMyMjczMWZhODlmZDY3YjA3OWJhZDdiNGU4MGU0Y2MxMjM)
+
 # 参加を申し込む
-## メーリングリストへの登録
-## 参加申し込み
+
+大会の数ヶ月前に、Slackおよびメーリングリストに参加者募集の情報が流れます。
+
+その後、ロボカップ日本委員会のHPにて参加登録用のExcelシートが公開されます。これに必要情報を記入し日本委員会へメールすることで、参加登録が完了します。
+
 # 大会環境の構築する
 ##	必要なソフトウェア
 　レフェリーボックスとビジョンをシェルスクリプトを実行してインストールして下さい．
@@ -19,7 +29,7 @@
 
 # ルールを学ぶ
 　ルールは公式wikiで確認できます．
-　[ルール配布ページ](http://wiki.robocup.org/Small_Size_League/Rules)
+　[ルール配布ページ](https://ssl.robocup.org/rules/)
 
 # 参加チームの情報を学ぶ
 　世界大会に出場するチームはTDP(Team Description Paper)を提出・公開します．
