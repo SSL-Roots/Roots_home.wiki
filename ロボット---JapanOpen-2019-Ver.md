@@ -1,4 +1,4 @@
-# ロボット - RoboCup JapanOpen 2019 Ver
+# ロボット - JapanOpen 2019 Ver
 
 ### 戦略ソフト
 
