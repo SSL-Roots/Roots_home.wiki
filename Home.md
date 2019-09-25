@@ -20,10 +20,10 @@ Rootsはロボットのデータ，プログラム，その他参加に当たっ
 
 ・その他，モノづくりを楽しんでいる方
 
-## RoboCup JapanOpen2019 に参加したロボットのリソース
+## RoboCup JapanOpen2019 に参加したロボットのアセット
 
 RootsはRoboCup JapanOpen2019へ参加し、準優勝しました。  
-以下で、そのロボットのすべてのリソースを公開しています。
+以下で、そのロボットのすべてのアセットを公開しています。
 
 [ロボット - JapanOpen 2019 Ver](https://github.com/SSL-Roots/Roots_home/wiki/robot_Ver_JapanOpen2019)
 
