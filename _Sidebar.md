@@ -31,6 +31,8 @@
 
 [小さなフィールドの設営方法](https://github.com/SSL-Roots/Roots_home/wiki/フィールドをセッティングする)
 
+[Elecrowへ基板の発注方法](https://github.com/SSL-Roots/Roots_home/wiki/Elecrowへ基板の発注方法)
+
 ---------------
 
 ### Rootsについて知る
