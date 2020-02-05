@@ -1,5 +1,9 @@
 # ロボット - JapanOpen 2019 Ver
 
+↓質問があればRootsのツイッターアカウントに気軽に聞いてください。
+
+[Roots Twitter公式アカウント](https://twitter.com/roots_ssl)
+
 ### 戦略ソフト
 
 [CON-SAI2](https://github.com/SSL-Roots/consai2)
