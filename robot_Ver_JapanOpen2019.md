@@ -9,6 +9,7 @@
 [CON-SAI2](https://github.com/SSL-Roots/consai2)
 
 ### メカ
+
 [3D CAD Model](https://a360.co/2mJYBCH)
 
 メカの設計思想がメンバーの個人ブログに詳しくまとめられています。  
@@ -19,6 +20,7 @@ https://kuwango.hatenablog.com/entry/2019/09/06/231057
 https://kuwango.hatenablog.com/entry/2019/09/23/075951  
 
 ### 回路
+
 [回路図(PDF)](https://drive.google.com/open?id=15ZcZXkTQO8EKfN9fWiDip_qolnBo0fbB)  
 [部品表](https://drive.google.com/open?id=1Y1U8xcwifXOH9cZM7hsw7a6IN30Jqk6StOXAICf5W8Y)  
 [Autodesk Eagle Schema file](https://drive.google.com/open?id=1lBEviJs7r6fzawfN-feYkrRAi2SBt9fg)  
@@ -31,6 +33,19 @@ https://kuwango.hatenablog.com/entry/2019/09/23/075951
 
 [ボールセンサ基板](https://github.com/SSL-Roots/Roots_home/wiki/%E3%83%AD%E3%83%9C%E3%82%AB%E3%83%83%E3%83%97SSL%E3%83%9E%E3%82%B7%E3%83%B3%E7%94%A8%E5%9B%9E%E8%B7%AF-%E3%83%9C%E3%83%BC%E3%83%AB%E3%82%BB%E3%83%B3%E3%82%B5%E5%9F%BA%E6%9D%BF)  
 [エンコーダ基板](https://github.com/SSL-Roots/Roots_home/wiki/%E3%83%AD%E3%83%9C%E3%82%AB%E3%83%83%E3%83%97SSL%E3%83%9E%E3%82%B7%E3%83%B3%E7%94%A8%E5%9B%9E%E8%B7%AF-%E3%82%A8%E3%83%B3%E3%82%B3%E3%83%BC%E3%83%80%E5%9F%BA%E6%9D%BF)
+
+### ライセンス
+
+<a rel="license" href="http://creativecommons.org/licenses/by-nc/4.0/"><img alt="クリエイティブ・コモンズ・ライセンス" style="border-width:0" src="https://i.creativecommons.org/l/by-nc/4.0/88x31.png" /></a>
+
+ロボットの設計データは
+[クリエイティブ・コモンズ 表示 - 非営利 4.0 国際 ライセンス](http://creativecommons.org/licenses/by-nc/4.0/)
+の下に提供されています。
+
+GitHubリポジトリやmbedリポジトリにアップロードしたデータのライセンスについては、
+それぞれのライセンスファイルを参照してください。
+
+### 写真
 
 ![robots_front](https://github.com/SSL-Roots/Roots_home/blob/master/image/2019/robots_front.jpeg)
 ![robots_top](https://github.com/SSL-Roots/Roots_home/blob/master/image/2019/robots_top.jpeg)
