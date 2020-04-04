@@ -32,8 +32,8 @@ https://kuwango.hatenablog.com/entry/2019/09/23/075951
 [ボールセンサ基板](https://github.com/SSL-Roots/Roots_home/wiki/%E3%83%AD%E3%83%9C%E3%82%AB%E3%83%83%E3%83%97SSL%E3%83%9E%E3%82%B7%E3%83%B3%E7%94%A8%E5%9B%9E%E8%B7%AF-%E3%83%9C%E3%83%BC%E3%83%AB%E3%82%BB%E3%83%B3%E3%82%B5%E5%9F%BA%E6%9D%BF)  
 [エンコーダ基板](https://github.com/SSL-Roots/Roots_home/wiki/%E3%83%AD%E3%83%9C%E3%82%AB%E3%83%83%E3%83%97SSL%E3%83%9E%E3%82%B7%E3%83%B3%E7%94%A8%E5%9B%9E%E8%B7%AF-%E3%82%A8%E3%83%B3%E3%82%B3%E3%83%BC%E3%83%80%E5%9F%BA%E6%9D%BF)
 
-![Roots製のSSLロボット](https://github.com/SSL-Roots/Roots_home/wiki/img_system/DSCF2031.JPG)
-![Roots製のSSLロボット](https://github.com/SSL-Roots/Roots_home/wiki/img_system/DSC08979.JPG)
-![Roots製のSSLロボット](https://github.com/SSL-Roots/Roots_home/wiki/img_system/4X5A6467.JPG)
-![Roots製のSSLロボット](https://github.com/SSL-Roots/Roots_home/wiki/img_system/4X5A6471.JPG)
-![Roots製のSSLロボット](https://github.com/SSL-Roots/Roots_home/wiki/img_system/DSCF7352.JPG)
+![robots_front](https://github.com/SSL-Roots/Roots_home/blob/master/image/2019/robots_front.jpeg)
+![robots_top](https://github.com/SSL-Roots/Roots_home/blob/master/image/2019/robots_top.jpeg)
+![robot_body_side](https://github.com/SSL-Roots/Roots_home/blob/master/image/2019/robot_body_side.jpeg)
+![robot_body_top](https://github.com/SSL-Roots/Roots_home/blob/master/image/2019/robot_body_top.jpeg)
+![lined_up_robots](https://github.com/SSL-Roots/Roots_home/blob/master/image/2019/lined_up_robots.jpeg)
