@@ -13,11 +13,12 @@
 [3D CAD Model](https://a360.co/2mJYBCH)
 
 メカの設計思想がメンバーの個人ブログに詳しくまとめられています。  
-https://kuwango.hatenablog.com/entry/2019/08/20/090240  
-https://kuwango.hatenablog.com/entry/2019/08/22/121500  
-https://kuwango.hatenablog.com/entry/2019/09/02/085118  
-https://kuwango.hatenablog.com/entry/2019/09/06/231057  
-https://kuwango.hatenablog.com/entry/2019/09/23/075951  
+- [【SSL】大解剖❗Rootsのロボットはここがスゴい！第０回](https://kuwango.hatenablog.com/entry/2019/08/20/090240)
+- [【SSL】大解剖❗Rootsのロボットはここがスゴい！第１回～設計思想編～](https://kuwango.hatenablog.com/entry/2019/08/22/121500)
+- [【SSL】大解剖❗Rootsのロボットはここがスゴい！第２回～回路部品編～](https://kuwango.hatenablog.com/entry/2019/09/02/085118)
+- [【SSL】大解剖❗Rootsのロボットはここがスゴい！第３回～足回り編～](https://kuwango.hatenablog.com/entry/2019/09/06/231057)
+- [【SSL】大解剖❗Rootsのロボットはここがスゴい！第４回～キッカー編～](https://kuwango.hatenablog.com/entry/2019/09/23/075951)
+- [【SSL】大解剖❗Rootsのロボットはここがスゴい！第５回～ドリブラ本体編～](https://kuwango.hatenablog.com/entry/2019/10/09/233917)
 
 ### 回路
 
