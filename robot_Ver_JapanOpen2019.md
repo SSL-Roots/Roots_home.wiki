@@ -23,6 +23,7 @@
 ### 回路
 
 [回路図(PDF)](https://drive.google.com/open?id=15ZcZXkTQO8EKfN9fWiDip_qolnBo0fbB)  
+[回路概要(PDF)](https://drive.google.com/open?id=1eQ57YusMVFL-WygFOJoyoH8jbAvdra5-)  
 [部品表](https://drive.google.com/open?id=1Y1U8xcwifXOH9cZM7hsw7a6IN30Jqk6StOXAICf5W8Y)  
 [Autodesk Eagle Schema file](https://drive.google.com/open?id=1lBEviJs7r6fzawfN-feYkrRAi2SBt9fg)  
 [Autodesk Eagle Board file](https://drive.google.com/open?id=1gaDT3Kfdr3wBv_L-SYoNdmxJi_Ptdced) 
